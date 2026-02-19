@@ -1,0 +1,14 @@
+{
+  "address": "0x000aB3853737842bED7Dabe3540E3e5336FE62a6",
+  "ok": false,
+  "response": {
+    "status": "0",
+    "message": "NOTOK",
+    "result": "Missing/Invalid API Key"
+  },
+  "fallback_source": {
+    "method": "deployment-build-info",
+    "contract_name": "ReClammPool",
+    "notes": "Etherscan API key unavailable in this environment; source and ABI populated from balancer-deployments artifacts/build-info."
+  }
+}

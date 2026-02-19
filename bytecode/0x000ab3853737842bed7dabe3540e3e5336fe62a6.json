@@ -1,0 +1,8 @@
+{
+  "address": "0x000aB3853737842bED7Dabe3540E3e5336FE62a6",
+  "chain": "ethereum",
+  "rpc": "https://eth.llamarpc.com",
+  "code_size_bytes": 24569,
+  "runtime_bytecode_keccak256": "0x46d9619639f2060253b389cb78d99515fe1c7a95c8b98b7250daccc49a1495ee",
+  "fetched_via": "eth_getCode"
+}
