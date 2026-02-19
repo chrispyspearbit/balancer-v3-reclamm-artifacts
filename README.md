@@ -24,3 +24,4 @@ Useful docs:
 - `docs/ADDRESSES_BY_NETWORK.md`
 - `docs/ADDRESSES_ALL.md`
 - `docs/PROVENANCE.md`
+- `docs/WHAT_TO_SCAN.md`
